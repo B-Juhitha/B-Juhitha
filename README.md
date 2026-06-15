@@ -9,7 +9,7 @@
 ## About Me
 - CGPA: 7.65
 - Expected Graduation: 2028
-- Java Development Intern at Empower SofTech
+- Certified Java Development Intern at Empower SofTech (Dec 2025 – May 2026)
 
 ## Skills
 - C Programming
