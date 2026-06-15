@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋 I'm Baratam Juhitha
 
-<!--
-**B-Juhitha/B-Juhitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AIML Student at Anurag University
 
-Here are some ideas to get you started:
+💻 Java Developer | WordPress Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📈 SEO & Digital Marketing Enthusiast
+
+## About Me
+- CGPA: 7.65
+- Expected Graduation: 2028
+- Java Development Intern at Empower SofTech
+
+## Skills
+- C Programming
+- Core Java
+- Advanced Java
+- Python (Learning)
+- WordPress
+- SEO
+- Digital Marketing
+
+## Projects
+- Reverse Assistant Management System
+- Laxmi Dental Care Website
+- SEO Blog Portfolio
+
+## Connect With Me
+📧 baratamjuhitha@gmail.com
+🔗 LinkedIn: linkedin.com/in/baratam-juhitha-934171386
